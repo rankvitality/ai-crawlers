@@ -1,0 +1,272 @@
+[
+  {
+    "name": "GPTBot",
+    "operator": "OpenAI",
+    "robots_token": "GPTBot",
+    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; GPTBot/1.4; +https://openai.com/gptbot",
+    "purpose": "training",
+    "respects_robots_txt": true,
+    "source_url": "https://developers.openai.com/api/docs/bots",
+    "last_verified": "2026-12-27"
+  },
+  {
+    "name": "OAI-SearchBot",
+    "operator": "OpenAI",
+    "robots_token": "OAI-SearchBot",
+    "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36; compatible; OAI-SearchBot/1.4; +https://openai.com/searchbot",
+    "purpose": "search",
+    "respects_robots_txt": true,
+    "source_url": "https://developers.openai.com/api/docs/bots",
+    "last_verified": "2026-12-27"
+  },
+  {
+    "name": "ChatGPT-User",
+    "operator": "OpenAI",
+    "robots_token": "ChatGPT-User",
+    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ChatGPT-User/1.0; +https://openai.com/bot",
+    "purpose": "user-triggered",
+    "respects_robots_txt": null,
+    "source_url": "https://developers.openai.com/api/docs/bots",
+    "last_verified": "2026-12-27"
+  },
+  {
+    "name": "ClaudeBot",
+    "operator": "Anthropic",
+    "robots_token": "ClaudeBot",
+    "user_agent": null,
+    "purpose": "training",
+    "respects_robots_txt": true,
+    "source_url": "https://privacy.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+    "last_verified": "2026-12-27"
+  },
+  {
+    "name": "Claude-SearchBot",
+    "operator": "Anthropic",
+    "robots_token": "Claude-SearchBot",
+    "user_agent": null,
+    "purpose": "search",
+    "respects_robots_txt": true,
+    "source_url": "https://privacy.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+    "last_verified": "2026-12-27"
+  },
+  {
+    "name": "Claude-User",
+    "operator": "Anthropic",
+    "robots_token": "Claude-User",
+    "user_agent": null,
+    "purpose": "user-triggered",
+    "respects_robots_txt": true,
+    "source_url": "https://privacy.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+    "last_verified": "2026-12-27"
+  },
+  {
+    "name": "Googlebot",
+    "operator": "Google",
+    "robots_token": "Googlebot",
+    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Googlebot/2.1; +http://www.google.com/bot.html) Chrome/W.X.Y.Z Safari/537.36",
+    "purpose": "search",
+    "respects_robots_txt": true,
+    "source_url": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+    "last_verified": "2026-12-27"
+  },
+  {
+    "name": "Google-Extended",
+    "operator": "Google",
+    "robots_token": "Google-Extended",
+    "user_agent": null,
+    "purpose": "training and grounding control",
+    "respects_robots_txt": true,
+    "source_url": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+    "last_verified": "2026-12-27"
+  },
+  {
+    "name": "Google-CloudVertexBot",
+    "operator": "Google",
+    "robots_token": "Google-CloudVertexBot",
+    "user_agent": null,
+    "purpose": "search",
+    "respects_robots_txt": true,
+    "source_url": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+    "last_verified": "2026-12-27"
+  },
+  {
+    "name": "PerplexityBot",
+    "operator": "Perplexity",
+    "robots_token": "PerplexityBot",
+    "user_agent": "Mozilla/5.0 (compatible; PerplexityBot/1.0; +https://perplexity.ai/perplexitybot)",
+    "purpose": "search",
+    "respects_robots_txt": true,
+    "source_url": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers",
+    "last_verified": "2026-12-27"
+  },
+  {
+    "name": "Perplexity-User",
+    "operator": "Perplexity",
+    "robots_token": "Perplexity-User",
+    "user_agent": "Mozilla/5.0 (compatible; Perplexity-User/1.0; +https://perplexity.ai/perplexity-user)",
+    "purpose": "user-triggered",
+    "respects_robots_txt": false,
+    "source_url": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers",
+    "last_verified": "2026-12-27"
+  },
+  {
+    "name": "Applebot",
+    "operator": "Apple",
+    "robots_token": "Applebot",
+    "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Safari/605.1.15 (Applebot/0.1; +http://www.apple.com/go/applebot)",
+    "purpose": "search and training",
+    "respects_robots_txt": true,
+    "source_url": "https://support.apple.com/en-us/119829",
+    "last_verified": "2026-12-27"
+  },
+  {
+    "name": "Applebot-Extended",
+    "operator": "Apple",
+    "robots_token": "Applebot-Extended",
+    "user_agent": null,
+    "purpose": "training control",
+    "respects_robots_txt": true,
+    "source_url": "https://support.apple.com/en-us/119829",
+    "last_verified": "2026-12-27"
+  },
+  {
+    "name": "Meta-ExternalAgent",
+    "operator": "Meta",
+    "robots_token": "Meta-ExternalAgent",
+    "user_agent": "meta-externalagent/1.1",
+    "purpose": "training and indexing",
+    "respects_robots_txt": true,
+    "source_url": "https://developers.facebook.com/documentation/sharing/webmasters/web-crawlers",
+    "last_verified": "2026-12-27"
+  },
+  {
+    "name": "Meta-WebIndexer",
+    "operator": "Meta",
+    "robots_token": "Meta-WebIndexer",
+    "user_agent": "meta-webindexer/1.1",
+    "purpose": "search",
+    "respects_robots_txt": true,
+    "source_url": "https://developers.facebook.com/documentation/sharing/webmasters/web-crawlers",
+    "last_verified": "2026-12-27"
+  },
+  {
+    "name": "Meta-ExternalFetcher",
+    "operator": "Meta",
+    "robots_token": "Meta-ExternalFetcher",
+    "user_agent": "meta-externalfetcher/1.1",
+    "purpose": "user-triggered",
+    "respects_robots_txt": null,
+    "source_url": "https://developers.facebook.com/documentation/sharing/webmasters/web-crawlers",
+    "last_verified": "2026-12-27"
+  },
+  {
+    "name": "Amazonbot",
+    "operator": "Amazon",
+    "robots_token": "Amazonbot",
+    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Amazonbot/0.1) Chrome/W.X.Y.Z Safari/537.36",
+    "purpose": "training and product improvement",
+    "respects_robots_txt": true,
+    "source_url": "https://developer.amazon.com/docs/amazonbot/amazonbot",
+    "last_verified": "2026-12-27"
+  },
+  {
+    "name": "Amzn-SearchBot",
+    "operator": "Amazon",
+    "robots_token": "Amzn-SearchBot",
+    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Amzn-SearchBot/0.1) Chrome/W.X.Y.Z Safari/537.36",
+    "purpose": "search",
+    "respects_robots_txt": true,
+    "source_url": "https://developer.amazon.com/docs/amazonbot/amazonbot",
+    "last_verified": "2026-12-27"
+  },
+  {
+    "name": "Amzn-User",
+    "operator": "Amazon",
+    "robots_token": "Amzn-User",
+    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Amzn-User/0.1) Chrome/W.X.Y.Z Safari/537.36",
+    "purpose": "user-triggered",
+    "respects_robots_txt": null,
+    "source_url": "https://developer.amazon.com/docs/amazonbot/amazonbot",
+    "last_verified": "2026-12-27"
+  },
+  {
+    "name": "CCBot",
+    "operator": "Common Crawl",
+    "robots_token": "CCBot",
+    "user_agent": "CCBot/2.0 (https://commoncrawl.org/faq/)",
+    "purpose": "open web archive",
+    "respects_robots_txt": true,
+    "source_url": "https://commoncrawl.org/ccbot",
+    "last_verified": "2026-12-27"
+  },
+  {
+    "name": "Bytespider",
+    "operator": "ByteDance",
+    "robots_token": "Bytespider",
+    "user_agent": "Mozilla/5.0 (compatible; Bytespider; https://zhanzhang.toutiao.com/) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/ 70.0.0.0 Safari/537.36",
+    "purpose": "search",
+    "respects_robots_txt": null,
+    "source_url": "https://zhanzhang.toutiao.com/docs/intro/26899",
+    "last_verified": "2026-12-27"
+  },
+  {
+    "name": "Bingbot",
+    "operator": "Microsoft",
+    "robots_token": "Bingbot",
+    "user_agent": "Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)",
+    "purpose": "search",
+    "respects_robots_txt": true,
+    "source_url": "https://www.bing.com/webmasters/help/which-crawlers-does-bing-use-8c184ec0",
+    "last_verified": "2026-12-27"
+  },
+  {
+    "name": "MistralAI-Training",
+    "operator": "Mistral AI",
+    "robots_token": "MistralAI-Training",
+    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; MistralAI-Training/1.0; +https://docs.mistral.ai/robots)",
+    "purpose": "training",
+    "respects_robots_txt": true,
+    "source_url": "https://docs.mistral.ai/robots/",
+    "last_verified": "2026-12-27"
+  },
+  {
+    "name": "MistralAI-Index",
+    "operator": "Mistral AI",
+    "robots_token": "MistralAI-Index",
+    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; MistralAI-Index/1.0; +https://docs.mistral.ai/robots)",
+    "purpose": "search",
+    "respects_robots_txt": true,
+    "source_url": "https://docs.mistral.ai/robots/",
+    "last_verified": "2026-12-27"
+  },
+  {
+    "name": "MistralAI-User",
+    "operator": "Mistral AI",
+    "robots_token": "MistralAI-User",
+    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; MistralAI-User/1.0; +https://docs.mistral.ai/robots)",
+    "purpose": "user-triggered",
+    "respects_robots_txt": true,
+    "source_url": "https://docs.mistral.ai/robots/",
+    "last_verified": "2026-12-27"
+  },
+  {
+    "name": "DuckAssistBot",
+    "operator": "DuckDuckGo",
+    "robots_token": "DuckAssistBot",
+    "user_agent": "DuckAssistBot/1.2; (+http://duckduckgo.com/duckassistbot.html)",
+    "purpose": "search",
+    "respects_robots_txt": true,
+    "source_url": "https://duckduckgo.com/duckduckgo-help-pages/results/duckassistbot",
+    "last_verified": "2026-12-27"
+  },
+  {
+    "name": "YouBot",
+    "operator": "You.com",
+    "robots_token": "YouBot",
+    "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; YouBot/1.0; +https://docs.you.com/youbot; env:prod) Chrome/X.X.X.X Safari/537.36",
+    "purpose": "search",
+    "respects_robots_txt": true,
+    "source_url": "https://you.com/docs/youbot",
+    "last_verified": "2026-12-27"
+  }
+]

@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AI crawlers",
+  "type": "array",
+  "minItems": 1,
+  "uniqueItems": true,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "name",
+      "operator",
+      "robots_token",
+      "user_agent",
+      "purpose",
+      "respects_robots_txt",
+      "source_url",
+      "last_verified"
+    ],
+    "properties": {
+      "name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "operator": {
+        "type": "string",
+        "minLength": 1
+      },
+      "robots_token": {
+        "type": "string",
+        "pattern": "^[A-Za-z_-]+$"
+      },
+      "user_agent": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "minLength": 1
+      },
+      "purpose": {
+        "type": "string",
+        "enum": [
+          "training",
+          "search",
+          "user-triggered",
+          "training and grounding control",
+          "search and training",
+          "training control",
+          "training and indexing",
+          "training and product improvement",
+          "open web archive"
+        ]
+      },
+      "respects_robots_txt": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "source_url": {
+        "type": "string",
+        "format": "uri",
+        "pattern": "^https://[^\\s]+$"
+      },
+      "last_verified": {
+        "type": "string",
+        "format": "date",
+        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+      }
+    }
+  }
+}

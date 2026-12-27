@@ -1,0 +1,28 @@
+name,operator,robots_token,user_agent,purpose,respects_robots_txt,source_url,last_verified
+GPTBot,OpenAI,GPTBot,"Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; GPTBot/1.4; +https://openai.com/gptbot",training,true,https://developers.openai.com/api/docs/bots,2026-12-27
+OAI-SearchBot,OpenAI,OAI-SearchBot,"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36; compatible; OAI-SearchBot/1.4; +https://openai.com/searchbot",search,true,https://developers.openai.com/api/docs/bots,2026-12-27
+ChatGPT-User,OpenAI,ChatGPT-User,"Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ChatGPT-User/1.0; +https://openai.com/bot",user-triggered,,https://developers.openai.com/api/docs/bots,2026-12-27
+ClaudeBot,Anthropic,ClaudeBot,,training,true,https://privacy.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler,2026-12-27
+Claude-SearchBot,Anthropic,Claude-SearchBot,,search,true,https://privacy.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler,2026-12-27
+Claude-User,Anthropic,Claude-User,,user-triggered,true,https://privacy.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler,2026-12-27
+Googlebot,Google,Googlebot,"Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Googlebot/2.1; +http://www.google.com/bot.html) Chrome/W.X.Y.Z Safari/537.36",search,true,https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers,2026-12-27
+Google-Extended,Google,Google-Extended,,training and grounding control,true,https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers,2026-12-27
+Google-CloudVertexBot,Google,Google-CloudVertexBot,,search,true,https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers,2026-12-27
+PerplexityBot,Perplexity,PerplexityBot,Mozilla/5.0 (compatible; PerplexityBot/1.0; +https://perplexity.ai/perplexitybot),search,true,https://docs.perplexity.ai/docs/resources/perplexity-crawlers,2026-12-27
+Perplexity-User,Perplexity,Perplexity-User,Mozilla/5.0 (compatible; Perplexity-User/1.0; +https://perplexity.ai/perplexity-user),user-triggered,false,https://docs.perplexity.ai/docs/resources/perplexity-crawlers,2026-12-27
+Applebot,Apple,Applebot,"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Safari/605.1.15 (Applebot/0.1; +http://www.apple.com/go/applebot)",search and training,true,https://support.apple.com/en-us/119829,2026-12-27
+Applebot-Extended,Apple,Applebot-Extended,,training control,true,https://support.apple.com/en-us/119829,2026-12-27
+Meta-ExternalAgent,Meta,Meta-ExternalAgent,meta-externalagent/1.1,training and indexing,true,https://developers.facebook.com/documentation/sharing/webmasters/web-crawlers,2026-12-27
+Meta-WebIndexer,Meta,Meta-WebIndexer,meta-webindexer/1.1,search,true,https://developers.facebook.com/documentation/sharing/webmasters/web-crawlers,2026-12-27
+Meta-ExternalFetcher,Meta,Meta-ExternalFetcher,meta-externalfetcher/1.1,user-triggered,,https://developers.facebook.com/documentation/sharing/webmasters/web-crawlers,2026-12-27
+Amazonbot,Amazon,Amazonbot,"Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Amazonbot/0.1) Chrome/W.X.Y.Z Safari/537.36",training and product improvement,true,https://developer.amazon.com/docs/amazonbot/amazonbot,2026-12-27
+Amzn-SearchBot,Amazon,Amzn-SearchBot,"Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Amzn-SearchBot/0.1) Chrome/W.X.Y.Z Safari/537.36",search,true,https://developer.amazon.com/docs/amazonbot/amazonbot,2026-12-27
+Amzn-User,Amazon,Amzn-User,"Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Amzn-User/0.1) Chrome/W.X.Y.Z Safari/537.36",user-triggered,,https://developer.amazon.com/docs/amazonbot/amazonbot,2026-12-27
+CCBot,Common Crawl,CCBot,CCBot/2.0 (https://commoncrawl.org/faq/),open web archive,true,https://commoncrawl.org/ccbot,2026-12-27
+Bytespider,ByteDance,Bytespider,"Mozilla/5.0 (compatible; Bytespider; https://zhanzhang.toutiao.com/) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/ 70.0.0.0 Safari/537.36",search,,https://zhanzhang.toutiao.com/docs/intro/26899,2026-12-27
+Bingbot,Microsoft,Bingbot,Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm),search,true,https://www.bing.com/webmasters/help/which-crawlers-does-bing-use-8c184ec0,2026-12-27
+MistralAI-Training,Mistral AI,MistralAI-Training,"Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; MistralAI-Training/1.0; +https://docs.mistral.ai/robots)",training,true,https://docs.mistral.ai/robots/,2026-12-27
+MistralAI-Index,Mistral AI,MistralAI-Index,"Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; MistralAI-Index/1.0; +https://docs.mistral.ai/robots)",search,true,https://docs.mistral.ai/robots/,2026-12-27
+MistralAI-User,Mistral AI,MistralAI-User,"Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; MistralAI-User/1.0; +https://docs.mistral.ai/robots)",user-triggered,true,https://docs.mistral.ai/robots/,2026-12-27
+DuckAssistBot,DuckDuckGo,DuckAssistBot,DuckAssistBot/1.2; (+http://duckduckgo.com/duckassistbot.html),search,true,https://duckduckgo.com/duckduckgo-help-pages/results/duckassistbot,2026-12-27
+YouBot,You.com,YouBot,"Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; YouBot/1.0; +https://docs.you.com/youbot; env:prod) Chrome/X.X.X.X Safari/537.36",search,true,https://you.com/docs/youbot,2026-12-27
